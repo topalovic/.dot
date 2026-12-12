@@ -1,6 +1,0 @@
-#!/usr/bin/env bash
-#
-# Most frequent lsof scan.
-
-set -e
-exec lsof +c32 -iTCP -sTCP:LISTEN -P -n

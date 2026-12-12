@@ -1,6 +1,0 @@
-#!/usr/bin/env bash
-#
-# Simple HTTP Server:
-# $ webserver [port]
-
-python -m http.server "$@"
